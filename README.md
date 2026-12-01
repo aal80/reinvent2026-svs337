@@ -1,17 +1,16 @@
-# SVS337 - AWS Lambda MicroVMs: Strong Isolation for Agents & Beyond
-
-(reinvent2026-SVS337)
+# SVS337/SVS333 - AWS Lambda MicroVMs: Strong Isolation for Agents & Beyond
 
 Agents running generated code, multi-tenant platforms, and untrusted workloads all need strong isolation, but each traditional compute option forces a tradeoff. VMs isolate well but start slowly. Containers are fast but share a kernel. Functions scale to zero but limit state. Teams close the gaps with isolation logic they build and maintain themselves. Lambda MicroVMs offer sandboxes with VM-level isolation for each agent, tenant, or task: state that persists across invocations, automatic suspend on idle, resume on demand. This session covers how MicroVMs work, the security and isolation model, lifecycle management, and patterns for agentic sandboxing and untrusted code execution.
 
-## Video (click to watch)
+## Breakout video (click to watch)
 TBD
 <!--
 [![](https://img.youtube.com/vi/_____/0.jpg)](https://www.youtube.com/watch?v=_____)
 -->
 
 ## Slides
-* [Session presentation slides - TBD](./TBD.pdf?raw=true)
+* [SVS333 - Chalktalk](./SVS333.pdf?raw=true)
+* [SVS337 - Breakout](./SVS337.pdf?raw=true)
 
 ## Useful links
 * [[Docs] Lambda MicroVM docs](https://docs.aws.amazon.com/lambda/latest/dg/lambda-microvms-guide.html)
