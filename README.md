@@ -16,6 +16,7 @@ TBD
 * [[Docs] Lambda MicroVM docs](https://docs.aws.amazon.com/lambda/latest/dg/lambda-microvms-guide.html)
 * [[Workshop] Lambda MicroVM workshop](https://catalog.us-east-1.prod.workshops.aws/workshops/6d4c8211-decb-4c20-932a-4de228ef152e/en-US)
 * [[Samples] Lambda MicroVM sample patterns](https://serverlessland.com/patterns?services=lambda-microvms)
+* [[Blog] Baking a Fast Lambda MicroVM: Lessons Learned in the Trenches](https://edjgeek.com/blog/baking-fast-microvm/)
 
 ## Claude Managed Agents
 * [[Webinar] Deploying secure production-ready agents with Claude Managed Agents on AWS](https://aal80.github.io/2026-webinar-aws-anthropic-claude-managed-agents-with-lambda-microvms/)
