@@ -10,7 +10,7 @@ TBD
 
 ## Slides
 * [SVS333 - Chalktalk](./svs333.pdf?raw=true)
-* [SVS337 - Breakout](./svs337.pdf?raw=true) - Will be published on Thursday
+* [SVS337 - Breakout](./svs337.pdf?raw=true)
 
 ## Useful links
 * [[Docs] Lambda MicroVM docs](https://docs.aws.amazon.com/lambda/latest/dg/lambda-microvms-guide.html)
