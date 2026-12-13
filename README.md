@@ -3,10 +3,8 @@
 Agents running generated code, multi-tenant platforms, and untrusted workloads all need strong isolation, but each traditional compute option forces a tradeoff. VMs isolate well but start slowly. Containers are fast but share a kernel. Functions scale to zero but limit state. Teams close the gaps with isolation logic they build and maintain themselves. Lambda MicroVMs offer sandboxes with VM-level isolation for each agent, tenant, or task: state that persists across invocations, automatic suspend on idle, resume on demand. This session covers how MicroVMs work, the security and isolation model, lifecycle management, and patterns for agentic sandboxing and untrusted code execution.
 
 ## Breakout video (click to watch)
-TBD
-<!--
-[![](https://img.youtube.com/vi/_____/0.jpg)](https://www.youtube.com/watch?v=_____)
--->
+
+[![](https://img.youtube.com/vi/KVQbayaDUkQ/0.jpg)](https://www.youtube.com/watch?v=KVQbayaDUkQ)
 
 ## Slides
 * [SVS333 - Chalktalk](./svs333.pdf?raw=true)
